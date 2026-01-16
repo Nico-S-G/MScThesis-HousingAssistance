@@ -1,0 +1,6 @@
+.DS_Store
+.Rhistory
+.ipynb_checkpoints
+Data/AHS/
+Data/HUD_CongressionalJustifications/
+Output/
