@@ -26,6 +26,7 @@ This is the README file for the code of my Master thesis comparing housing assis
 
 ## Respository Final Structure
 
+```
 ├── Code/
 │   ├── 0.BIP_Deflator.R
 │   ├── 1.1.Import_VariableNames.py
@@ -55,6 +56,7 @@ This is the README file for the code of my Master thesis comparing housing assis
 │   ├── Images/
 │   └── Tables/
 └── README.md
+```
 
 ---------------------------------------------------------------------
 
